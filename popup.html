@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calculadora Divisas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 300px;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+    h3 {
+      margin-top: 0;
+      color: #333;
+      font-size: 1.1em;
+    }
+    input, select, button {
+      width: 100%;
+      margin: 8px 0;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    button {
+      background: #0b7dda;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #095caa;
+    }
+    pre {
+      background: #f1f1f1;
+      padding: 10px;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-size: 1.4em;
+      line-height: 1.2;
+    }
+    img {
+      display: block;
+      margin: 0 auto 10px;
+    }
+  </style>
+</head>
+<body>
+  <img src="icons/icon48.png" alt="Logo" width="32">
+  <div class="card">
+    <h3>Valores actuales</h3>
+    <pre id="valores">Cargando...</pre>
+  </div>
+  <div class="card">
+    <h3>Convertir</h3>
+    <input type="number" id="monto" placeholder="Monto" value="" />
+    <select id="origen">
+      <option value="clp">CLP</option>
+      <option value="uf" selected>UF</option>
+      <option value="utm">UTM</option>
+      <option value="usd">USD</option>
+    </select>
+    <button id="convertir">Convertir</button>
+    <pre id="resultado"></pre>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
